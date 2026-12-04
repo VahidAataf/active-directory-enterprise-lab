@@ -1,5 +1,3 @@
-# active-directory-enterprise-lab
-
 # Active Directory & Group Policy Enterprise Lab (`ServerLab.local`)
 
 A hands-on Windows Server Active Directory lab simulating the IT infrastructure of **AvaTech**, a mid-sized technology organization. This project demonstrates Organizational Unit (OU) hierarchy design, Role-Based Access Control (RBAC), Group Nesting, Access Delegation, and Group Policy Object (GPO) deployment and verification.
