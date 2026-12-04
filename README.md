@@ -23,7 +23,7 @@ A hands-on Windows Server Active Directory lab simulating the IT infrastructure 
 * [`docs/architecture.md`](docs/architecture.md) — OU hierarchy, workstation placement, and user distribution.
 * [`docs/rbac-and-delegation.md`](docs/rbac-and-delegation.md) — Security group taxonomy, group membership matrix, nested group access, and delegated administration.
 * [`gpo-notes/policies.md`](gpo-notes/policies.md) — Detailed breakdown of all configured GPOs, exact policy paths, target OUs, and validation steps.
-* [`screenshots/`] (screenshots/) — Visual evidence from Active Directory, Group Policy Management, and client verification reports.
+* `screenshots/` — Visual evidence from Active Directory, Group Policy Management, and client verification reports.
 
 ## Architecture Overview
 
