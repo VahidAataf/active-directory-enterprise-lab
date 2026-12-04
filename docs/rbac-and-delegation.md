@@ -1,7 +1,5 @@
 ---
 
-
-```markdown
 # Role-Based Access Control (RBAC) & Delegation
 
 ## Security Group Taxonomy
