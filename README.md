@@ -22,6 +22,7 @@ A hands-on Windows Server Active Directory lab simulating the IT infrastructure 
 
 * [`docs/architecture.md`](docs/architecture.md) — OU hierarchy, workstation placement, and user distribution.
 * [`docs/rbac-and-delegation.md`](docs/rbac-and-delegation.md) — Security group taxonomy, group membership matrix, nested group access, and delegated administration.
+* [`docs/report.html`](docs/report.html) — Validation report on GPOs.
 * [`gpo-notes/policies.md`](gpo-notes/policies.md) — Detailed breakdown of all configured GPOs, exact policy paths, target OUs, and validation steps.
 * `screenshots/` — Visual evidence from Active Directory, Group Policy Management, and client verification reports.
 
@@ -34,5 +35,4 @@ A hands-on Windows Server Active Directory lab simulating the IT infrastructure 
 * **Password Reset Delegation:** Verified that `r.rezaei` (member of `G_Pass_Management`) can reset passwords for non-IT departments while `s.ahmadi` receives Access Denied.
 * **Local Workstation Administration:** Granted local administrator privileges on designated workstations via `G_Workstations_Management` without exposing `Domain Admins`.
 * **Group Policy Application & Exceptions:** Validated GPO inheritance, account lockout thresholds, screen inactivity locks, and removable storage write restrictions (with group-based exemption for `G_No_USB_Exempt`) using `gpupdate /force` and `gpresult /h report.html`.
-
-[Group Policy Results Report: report.html](docs/report.html)
+* [Group Policy Results Report: report.html](docs/report.html)
