@@ -35,4 +35,4 @@ A hands-on Windows Server Active Directory lab simulating the IT infrastructure 
 * **Local Workstation Administration:** Granted local administrator privileges on designated workstations via `G_Workstations_Management` without exposing `Domain Admins`.
 * **Group Policy Application & Exceptions:** Validated GPO inheritance, account lockout thresholds, screen inactivity locks, and removable storage write restrictions (with group-based exemption for `G_No_USB_Exempt`) using `gpupdate /force` and `gpresult /h report.html`.
 
-![Group Policy Results Report](docs/report.html)
+[Group Policy Results Report: report.html](docs/report.html)
