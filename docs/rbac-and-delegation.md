@@ -50,4 +50,4 @@ Rather than adding Helpdesk staff to `Domain Admins` or `Account Operators`, lea
    * Logged in as `r.rezaei` → Successfully reset password for `a.mohammadi`.
    * Logged in as `s.ahmadi` → Attempted password reset on `a.mohammadi` → Blocked (`Access Denied`).
 
-/* ![Delegation of Control Configuration](screenshots/04-delegate-control.png)  */
+// ![Delegation of Control Configuration](screenshots/04-delegate-control.png)
