@@ -54,7 +54,7 @@ All GPOs were created and linked in **Group Policy Management (`gpmc.msc`)** acr
 * **Security Filtering & Exception Override:**
   * Configured custom permissions under the **Delegation** tab for **`SERVERLAB\G_No_USB_Exempt`** (`Apply group policy: Deny`) so members of the exemption group retain write access while standard users are blocked.
 
-![Removable Storage Control and Exemption Delegation](screenshots/06-gpo-usb-exception.png)
+![Removable Storage Control and Exemption Delegation](../screenshots/06-gpo-usb-exception.png)
 
 ---
 
