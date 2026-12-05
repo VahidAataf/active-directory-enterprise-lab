@@ -2,7 +2,7 @@
 
 All GPOs were created and linked in **Group Policy Management (`gpmc.msc`)** across `ServerLab.local` to enforce baseline security, workstation hardening, desktop restrictions, removable media control, and user environment mappings.
 
-![Group Policy Management Overview](screenshots/05-gpmc-overview.png)
+![Group Policy Management Overview](../screenshots/05-gpmc-overview.png)
 
 ---
 
