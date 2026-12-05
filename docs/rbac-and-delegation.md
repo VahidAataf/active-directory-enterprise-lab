@@ -24,7 +24,9 @@ Used to assign specific privileges and access controls:
 * `G_Confidential_Shared_Access` — Read/Modify NTFS & Share access to sensitive HR/company folders.
 * `G_No_USB_Exempt` — Exception group allowed to bypass removable storage write restrictions.
 
-![Organizational and Role Security Groups](screenshots/03-security-groups.png)
+![Organizational and Role Security Groups](../screenshots/03-security-groups.png)
+
+
 
 ## Group Membership & Nesting Matrix
 
